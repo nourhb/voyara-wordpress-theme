@@ -1,0 +1,18 @@
+/*
+Theme Name: Voyara
+Theme URI: https://nour-hb.vercel.app/
+Author: Nour El Houda Bouajila
+Author URI: https://nour-hb.vercel.app/
+Description: Complete multipage WordPress theme for Voyara Travel Studio, Hamilton, Ontario. Light-first editorial travel design with a trip finder quiz, 9 bookable trips with filters and itinerary modals, planning packages, advisor team, traveller stories, gallery, FAQ and working trip enquiry forms. Saved dark mode, live open-hours status and full SEO included. Built as a client-ready demo.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: voyara
+Tags: travel, travel agency, tours, light, dark, responsive, custom-logo, featured-images
+*/
+/* The demo styles are inlined in index.php (front-page template). This file
+   carries the theme header only, plus a small safety net. */
+body { margin: 0; }
